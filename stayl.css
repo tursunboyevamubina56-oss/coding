@@ -1,0 +1,23 @@
+.text-1{
+    background-color: black;
+    width: 150px;
+    height: 360px;
+    margin: 80px 150px 140px 650px;
+}
+.circle{
+    width: 80px;
+    height: 80px;
+    border: 2px solid green;
+    border-radius: 100px;
+    margin: auto;
+    margin-top: 40px;
+}
+.red{
+    background-color: red;
+}
+.yellow{
+    background-color: yellow;
+}
+.green{
+    background-color: green;
+}
